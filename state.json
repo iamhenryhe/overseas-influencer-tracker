@@ -23377,7 +23377,7 @@
       }
     },
     "jukan05:2127434199640793456": {
-      "claimed_at": "2026-11-30T20:14:42.582656Z",
+      "claimed_at": "2026-11-30T20:15:20.931738Z",
       "status": "partial_or_failed",
       "recipients": {
         "recipient_1": "pending"
@@ -23385,13 +23385,13 @@
       "sources": [
         "x_timeline:fxtwitter"
       ],
-      "delivered_at": "2026-11-30T20:14:47.796554Z",
+      "delivered_at": "2026-11-30T20:15:21.866658Z",
       "results": {
         "recipient_1": false
       }
     },
     "jukan05:2127431634303729687": {
-      "claimed_at": "2026-11-30T20:14:42.582675Z",
+      "claimed_at": "2026-11-30T20:15:20.931784Z",
       "status": "partial_or_failed",
       "recipients": {
         "recipient_1": "pending"
@@ -23399,13 +23399,13 @@
       "sources": [
         "x_timeline:fxtwitter"
       ],
-      "delivered_at": "2026-11-30T20:14:48.535987Z",
+      "delivered_at": "2026-11-30T20:15:22.626378Z",
       "results": {
         "recipient_1": false
       }
     },
     "jukan05:2127430053046964421": {
-      "claimed_at": "2026-11-30T20:14:42.582693Z",
+      "claimed_at": "2026-11-30T20:15:20.931805Z",
       "status": "partial_or_failed",
       "recipients": {
         "recipient_1": "pending"
@@ -23413,7 +23413,7 @@
       "sources": [
         "x_timeline:fxtwitter"
       ],
-      "delivered_at": "2026-11-30T20:14:49.365659Z",
+      "delivered_at": "2026-11-30T20:15:23.528705Z",
       "results": {
         "recipient_1": false
       }
@@ -23429,7 +23429,7 @@
   },
   "daily_push": {
     "date": "2026-11-30",
-    "count": 27
+    "count": 30
   },
-  "updated_at": "2026-11-30T20:14:49.365684Z"
+  "updated_at": "2026-11-30T20:15:23.528729Z"
 }

@@ -1838,10 +1838,7 @@
     "jukan05:2092752533358080202",
     "jukan05:2102389955465200095",
     "jukan05:2125005305537024201",
-    "jukan05:2128800442318799015",
-    "jukan05:2128762665271222381",
-    "jukan05:2128740662032179318",
-    "jukan05:2128734183698882873"
+    "jukan05:2128800442318799015"
   ],
   "claims": {
     "jukan05:2087711056470987222": {
@@ -24533,45 +24530,45 @@
       }
     },
     "jukan05:2128762665271222381": {
-      "claimed_at": "2026-12-04T11:16:50.666634Z",
-      "status": "partial_or_failed",
+      "claimed_at": "2026-12-04T11:18:31.928775Z",
+      "status": "delivered",
       "recipients": {
         "recipient_1": "pending"
       },
       "sources": [
         "x_timeline:fxtwitter"
       ],
-      "delivered_at": "2026-12-04T11:16:56.762916Z",
+      "delivered_at": "2026-12-04T11:18:33.413037Z",
       "results": {
-        "recipient_1": false
+        "recipient_1": true
       }
     },
     "jukan05:2128740662032179318": {
-      "claimed_at": "2026-12-04T11:16:50.666658Z",
-      "status": "partial_or_failed",
+      "claimed_at": "2026-12-04T11:18:31.928820Z",
+      "status": "delivered",
       "recipients": {
         "recipient_1": "pending"
       },
       "sources": [
         "x_timeline:fxtwitter"
       ],
-      "delivered_at": "2026-12-04T11:16:57.879397Z",
+      "delivered_at": "2026-12-04T11:18:34.482872Z",
       "results": {
-        "recipient_1": false
+        "recipient_1": true
       }
     },
     "jukan05:2128734183698882873": {
-      "claimed_at": "2026-12-04T11:16:50.666681Z",
-      "status": "partial_or_failed",
+      "claimed_at": "2026-12-04T11:18:31.928847Z",
+      "status": "delivered",
       "recipients": {
         "recipient_1": "pending"
       },
       "sources": [
         "x_timeline:fxtwitter"
       ],
-      "delivered_at": "2026-12-04T11:16:58.739971Z",
+      "delivered_at": "2026-12-04T11:18:35.374862Z",
       "results": {
-        "recipient_1": false
+        "recipient_1": true
       }
     }
   },
@@ -24585,7 +24582,7 @@
   },
   "daily_push": {
     "date": "2026-12-04",
-    "count": 20
+    "count": 23
   },
-  "updated_at": "2026-12-04T11:16:58.740001Z"
+  "updated_at": "2026-12-04T11:18:35.374886Z"
 }

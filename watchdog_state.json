@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "alert_active": true,
-  "alert_kind": "stale",
+  "alert_active": false,
+  "alert_kind": "",
   "alerted_at": "2026-12-09T13:45:17.754753Z",
-  "recovered_at": "2026-12-08T15:57:11.799799Z",
-  "message": "已经 166 分钟没有收到心跳，跟踪器可能停止或卡住。"
+  "recovered_at": "2026-12-10T04:42:55.684462Z"
 }

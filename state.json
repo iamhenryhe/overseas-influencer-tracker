@@ -1915,7 +1915,10 @@
     "jukan05:2131382069544763416",
     "jukan05:2131402876996190672",
     "jukan05:2131512698559250778",
-    "jukan05:2131506787610505609"
+    "jukan05:2131506787610505609",
+    "jukan05:2131533716837249419",
+    "jukan05:2131532054634598555",
+    "jukan05:2131531447639195691"
   ],
   "retry_ids": [
     "aleabitoreddit:2092166669900914978",
@@ -25980,19 +25983,61 @@
       "results": {
         "recipient_1": true
       }
+    },
+    "jukan05:2131533716837249419": {
+      "claimed_at": "2026-12-11T23:39:17.550331Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "x_timeline:fxtwitter"
+      ],
+      "delivered_at": "2026-12-11T23:39:18.600303Z",
+      "results": {
+        "recipient_1": true
+      }
+    },
+    "jukan05:2131532054634598555": {
+      "claimed_at": "2026-12-11T23:39:17.550384Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "x_timeline:fxtwitter"
+      ],
+      "delivered_at": "2026-12-11T23:39:19.347955Z",
+      "results": {
+        "recipient_1": true
+      }
+    },
+    "jukan05:2131531447639195691": {
+      "claimed_at": "2026-12-11T23:39:17.550407Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "x_timeline:fxtwitter"
+      ],
+      "delivered_at": "2026-12-11T23:39:20.152001Z",
+      "results": {
+        "recipient_1": true
+      }
     }
   },
   "last_published_at": {
-    "jukan05": "2026-12-11T22:13:23Z",
+    "jukan05": "2026-12-11T23:36:54Z",
     "aleabitoreddit": "2026-12-11T00:28:54Z"
   },
   "last_published_id": {
-    "jukan05": "2131512698559250778",
+    "jukan05": "2131533716837249419",
     "aleabitoreddit": "2131184414659117346"
   },
   "daily_push": {
     "date": "2026-12-11",
-    "count": 11
+    "count": 14
   },
-  "updated_at": "2026-12-11T22:54:16.549927Z"
+  "updated_at": "2026-12-11T23:39:20.152028Z"
 }

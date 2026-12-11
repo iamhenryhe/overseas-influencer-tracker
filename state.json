@@ -1911,7 +1911,8 @@
     "jukan05:2131243224220270887",
     "jukan05:2131281499811119494",
     "jukan05:2131350024911225045",
-    "jukan05:2131319665330881015"
+    "jukan05:2131319665330881015",
+    "jukan05:2131382069544763416"
   ],
   "retry_ids": [
     "aleabitoreddit:2092166669900914978",
@@ -25920,19 +25921,33 @@
       "results": {
         "recipient_1": true
       }
+    },
+    "jukan05:2131382069544763416": {
+      "claimed_at": "2026-12-11T13:40:23.438425Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "x_timeline:fxtwitter"
+      ],
+      "delivered_at": "2026-12-11T13:40:24.732758Z",
+      "results": {
+        "recipient_1": true
+      }
     }
   },
   "last_published_at": {
-    "jukan05": "2026-12-11T11:26:59Z",
+    "jukan05": "2026-12-11T13:34:19Z",
     "aleabitoreddit": "2026-12-11T00:28:54Z"
   },
   "last_published_id": {
-    "jukan05": "2131350024911225045",
+    "jukan05": "2131382069544763416",
     "aleabitoreddit": "2131184414659117346"
   },
   "daily_push": {
     "date": "2026-12-11",
-    "count": 7
+    "count": 8
   },
-  "updated_at": "2026-12-11T12:55:28.590428Z"
+  "updated_at": "2026-12-11T13:40:24.732784Z"
 }

@@ -2026,7 +2026,10 @@
     "jukan05:2134532509644079170",
     "jukan05:2134547525105541371",
     "jukan05:2134570367025107161",
-    "jukan05:2134601066444644633"
+    "jukan05:2134601066444644633",
+    "jukan05:2134610547517895029",
+    "jukan05:2134609663346061419",
+    "jukan05:2134609661567627443"
   ],
   "retry_ids": [
     "aleabitoreddit:2092166669900914978",
@@ -27645,19 +27648,61 @@
       "results": {
         "recipient_1": true
       }
+    },
+    "jukan05:2134610547517895029": {
+      "claimed_at": "2026-12-20T16:31:17.757357Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "x_timeline:fxtwitter"
+      ],
+      "delivered_at": "2026-12-20T16:31:18.787598Z",
+      "results": {
+        "recipient_1": true
+      }
+    },
+    "jukan05:2134609663346061419": {
+      "claimed_at": "2026-12-20T16:31:17.757409Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "x_timeline:fxtwitter"
+      ],
+      "delivered_at": "2026-12-20T16:31:19.762912Z",
+      "results": {
+        "recipient_1": true
+      }
+    },
+    "jukan05:2134609661567627443": {
+      "claimed_at": "2026-12-20T16:31:17.757449Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "x_timeline:fxtwitter"
+      ],
+      "delivered_at": "2026-12-20T16:31:20.769042Z",
+      "results": {
+        "recipient_1": true
+      }
     }
   },
   "last_published_at": {
-    "jukan05": "2026-12-20T10:45:27Z",
+    "jukan05": "2026-12-20T11:23:08Z",
     "aleabitoreddit": "2026-12-19T03:48:17Z"
   },
   "last_published_id": {
-    "jukan05": "2134601066444644633",
+    "jukan05": "2134610547517895029",
     "aleabitoreddit": "2134133693983908299"
   },
   "daily_push": {
     "date": "2026-12-20",
-    "count": 6
+    "count": 9
   },
-  "updated_at": "2026-12-20T10:46:24.578001Z"
+  "updated_at": "2026-12-20T16:31:20.769119Z"
 }

@@ -2100,7 +2100,10 @@
     "jukan05:2137128662453588287",
     "jukan05:2137197662382576066",
     "jukan05:2137314400575091064",
-    "jukan05:2137314116276732126"
+    "jukan05:2137314116276732126",
+    "aleabitoreddit:2137472994540970371",
+    "aleabitoreddit:2137457962541297957",
+    "aleabitoreddit:2137452446360457440"
   ],
   "retry_ids": [
     "aleabitoreddit:2092166669900914978",
@@ -28755,19 +28758,61 @@
       "results": {
         "recipient_1": true
       }
+    },
+    "aleabitoreddit:2137472994540970371": {
+      "claimed_at": "2026-12-28T09:14:51.565376Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "aichainmap_feed"
+      ],
+      "delivered_at": "2026-12-28T09:14:52.653757Z",
+      "results": {
+        "recipient_1": true
+      }
+    },
+    "aleabitoreddit:2137457962541297957": {
+      "claimed_at": "2026-12-28T09:14:51.565430Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "aichainmap_feed"
+      ],
+      "delivered_at": "2026-12-28T09:14:53.825796Z",
+      "results": {
+        "recipient_1": true
+      }
+    },
+    "aleabitoreddit:2137452446360457440": {
+      "claimed_at": "2026-12-28T09:14:51.565469Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "aichainmap_feed"
+      ],
+      "delivered_at": "2026-12-28T09:14:54.791540Z",
+      "results": {
+        "recipient_1": true
+      }
     }
   },
   "last_published_at": {
     "jukan05": "2026-12-27T22:27:17Z",
-    "aleabitoreddit": "2026-12-26T20:48:20Z"
+    "aleabitoreddit": "2026-12-28T08:57:28Z"
   },
   "last_published_id": {
     "jukan05": "2137314400575091064",
-    "aleabitoreddit": "2136927111269273901"
+    "aleabitoreddit": "2137472994540970371"
   },
   "daily_push": {
-    "date": "2026-12-27",
-    "count": 9
+    "date": "2026-12-28",
+    "count": 3
   },
-  "updated_at": "2026-12-27T23:15:57.164288Z"
+  "updated_at": "2026-12-28T09:14:54.791572Z"
 }

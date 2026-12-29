@@ -2110,7 +2110,10 @@
     "jukan05:2137432135053287768",
     "jukan05:2137515072226488501",
     "aleabitoreddit:2137587009795621143",
-    "jukan05:2137693150328271153"
+    "jukan05:2137693150328271153",
+    "jukan05:2137779397197521021",
+    "jukan05:2137749285315944472",
+    "jukan05:2137712165557793231"
   ],
   "retry_ids": [
     "aleabitoreddit:2092166669900914978",
@@ -28905,19 +28908,61 @@
       "results": {
         "recipient_1": true
       }
+    },
+    "jukan05:2137779397197521021": {
+      "claimed_at": "2026-12-29T05:15:43.057052Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "x_timeline:fxtwitter"
+      ],
+      "delivered_at": "2026-12-29T05:15:43.923301Z",
+      "results": {
+        "recipient_1": true
+      }
+    },
+    "jukan05:2137749285315944472": {
+      "claimed_at": "2026-12-29T05:15:43.057093Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "x_timeline:fxtwitter"
+      ],
+      "delivered_at": "2026-12-29T05:15:44.861146Z",
+      "results": {
+        "recipient_1": true
+      }
+    },
+    "jukan05:2137712165557793231": {
+      "claimed_at": "2026-12-29T05:15:43.057120Z",
+      "status": "delivered",
+      "recipients": {
+        "recipient_1": "pending"
+      },
+      "sources": [
+        "x_timeline:fxtwitter"
+      ],
+      "delivered_at": "2026-12-29T05:15:45.688929Z",
+      "results": {
+        "recipient_1": true
+      }
     }
   },
   "last_published_at": {
-    "jukan05": "2026-12-28T23:32:18Z",
+    "jukan05": "2026-12-29T05:15:00Z",
     "aleabitoreddit": "2026-12-28T16:30:32Z"
   },
   "last_published_id": {
-    "jukan05": "2137693150328271153",
+    "jukan05": "2137779397197521021",
     "aleabitoreddit": "2137587009795621143"
   },
   "daily_push": {
-    "date": "2026-12-28",
-    "count": 10
+    "date": "2026-12-29",
+    "count": 3
   },
-  "updated_at": "2026-12-28T23:32:34.811341Z"
+  "updated_at": "2026-12-29T05:15:45.688959Z"
 }

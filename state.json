@@ -29226,7 +29226,7 @@
       }
     },
     "aleabitoreddit:2138249485436248527": {
-      "claimed_at": "2026-12-30T16:10:00.623782Z",
+      "claimed_at": "2026-12-30T16:10:48.577520Z",
       "status": "partial_or_failed",
       "recipients": {
         "recipient_1": "pending"
@@ -29234,13 +29234,13 @@
       "sources": [
         "aichainmap_feed"
       ],
-      "delivered_at": "2026-12-30T16:10:06.849311Z",
+      "delivered_at": "2026-12-30T16:10:49.562070Z",
       "results": {
         "recipient_1": false
       }
     },
     "aleabitoreddit:2138245236954448308": {
-      "claimed_at": "2026-12-30T16:10:00.623800Z",
+      "claimed_at": "2026-12-30T16:10:48.577560Z",
       "status": "partial_or_failed",
       "recipients": {
         "recipient_1": "pending"
@@ -29248,7 +29248,7 @@
       "sources": [
         "aichainmap_feed"
       ],
-      "delivered_at": "2026-12-30T16:10:07.752312Z",
+      "delivered_at": "2026-12-30T16:10:50.600654Z",
       "results": {
         "recipient_1": false
       }
@@ -29264,7 +29264,7 @@
   },
   "daily_push": {
     "date": "2026-12-30",
-    "count": 14
+    "count": 16
   },
-  "updated_at": "2026-12-30T16:10:07.752345Z"
+  "updated_at": "2026-12-30T16:10:50.600684Z"
 }

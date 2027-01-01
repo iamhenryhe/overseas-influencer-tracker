@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T08:05:23.761335Z",
+  "updated_at": "2027-01-01T08:05:25.261969Z",
   "run_id": "53079932284",
   "iteration": 300,
-  "status": "ok",
+  "status": "finished",
   "exit_code": 0
 }
